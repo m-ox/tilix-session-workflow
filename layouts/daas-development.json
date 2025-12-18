@@ -1,0 +1,83 @@
+{
+    "child": {
+        "child1": {
+            "child1": {
+                "child1": {
+                    "directory": "/home/maud/Projects/daas-form-bridge",
+                    "height": 967,
+                    "profile": "2b7c4080-0ddd-46c5-8f23-563fd3ba789d",
+                    "readOnly": false,
+                    "synchronizedInput": true,
+                    "type": "Terminal",
+                    "uuid": "9cb56349-629d-46ca-922c-3a28cbb7d088",
+                    "width": 476
+                },
+                "child2": {
+                    "directory": "/home/maud/Projects/daas-form-frontend",
+                    "height": 277,
+                    "profile": "2b7c4080-0ddd-46c5-8f23-563fd3ba789d",
+                    "readOnly": false,
+                    "synchronizedInput": true,
+                    "type": "Terminal",
+                    "uuid": "9350b061-a83d-49eb-827d-218a5fe25462",
+                    "width": 476
+                },
+                "orientation": 1,
+                "position": 62,
+                "ratio": 0.776706827309236902,
+                "type": "Paned"
+            },
+            "child2": {
+                "child1": {
+                    "directory": "/home/maud/Projects/virtual-scansite",
+                    "height": 622,
+                    "profile": "2b7c4080-0ddd-46c5-8f23-563fd3ba789d",
+                    "readOnly": false,
+                    "synchronizedInput": true,
+                    "type": "Terminal",
+                    "uuid": "9770d2e1-2393-4a8c-9cc8-23c3cc6bd3d9",
+                    "width": 476
+                },
+                "child2": {
+                    "directory": "/home/maud/Projects/keycloak-dev",
+                    "height": 622,
+                    "profile": "2b7c4080-0ddd-46c5-8f23-563fd3ba789d",
+                    "readOnly": false,
+                    "synchronizedInput": true,
+                    "type": "Terminal",
+                    "uuid": "2696c0dc-a15f-46cb-bfbf-510ac3ec1892",
+                    "width": 476
+                },
+                "orientation": 1,
+                "position": 39,
+                "ratio": 0.499598393574297195,
+                "type": "Paned"
+            },
+            "orientation": 0,
+            "position": 49,
+            "ratio": 0.499475341028331576,
+            "type": "Paned"
+        },
+        "child2": {
+            "directory": "/home/maud/Projects/daas-db-management",
+            "height": 311,
+            "profile": "2b7c4080-0ddd-46c5-8f23-563fd3ba789d",
+            "readOnly": false,
+            "synchronizedInput": true,
+            "type": "Terminal",
+            "uuid": "9e13d213-4b6e-4334-88c1-4633ffcd9596",
+            "width": 953
+        },
+        "orientation": 1,
+        "position": 79,
+        "ratio": 0.799614643545279336,
+        "type": "Paned"
+    },
+    "height": 1557,
+    "name": "daas-development",
+    "synchronizedInput": false,
+    "type": "Session",
+    "uuid": "d25ff015-05e2-4820-8bcc-092a5678ec77",
+    "version": "1.0",
+    "width": 953
+}

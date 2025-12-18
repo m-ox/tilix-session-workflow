@@ -1,0 +1,67 @@
+{
+    "child": {
+        "child1": {
+            "directory": "/home/maud/Projects",
+            "height": 548,
+            "profile": "2b7c4080-0ddd-46c5-8f23-563fd3ba789d",
+            "readOnly": false,
+            "synchronizedInput": true,
+            "type": "Terminal",
+            "uuid": "cf325904-cf45-4360-92ef-7e506d12a81d",
+            "width": 967
+        },
+        "child2": {
+            "child1": {
+                "child1": {
+                    "directory": "/home/maud/tilix/dir/sshToBunnyheim",
+                    "height": 566,
+                    "profile": "2b7c4080-0ddd-46c5-8f23-563fd3ba789d",
+                    "readOnly": false,
+                    "synchronizedInput": true,
+                    "type": "Terminal",
+                    "uuid": "f3aee433-b3b8-4be4-b971-a4d6996e2cd0",
+                    "width": 482
+                },
+                "child2": {
+                    "directory": "/home/maud/tilix/dir/sshToHocus",
+                    "height": 566,
+                    "profile": "2b7c4080-0ddd-46c5-8f23-563fd3ba789d",
+                    "readOnly": false,
+                    "synchronizedInput": true,
+                    "type": "Terminal",
+                    "uuid": "cf5a914f-f6d0-4878-8867-d633c679890d",
+                    "width": 484
+                },
+                "orientation": 0,
+                "position": 49,
+                "ratio": 0.498448810754912097,
+                "type": "Paned"
+            },
+            "child2": {
+                "directory": "/home/maud/Projects",
+                "height": 619,
+                "profile": "2b7c4080-0ddd-46c5-8f23-563fd3ba789d",
+                "readOnly": false,
+                "synchronizedInput": true,
+                "type": "Terminal",
+                "uuid": "62757717-1ffa-4e81-aee9-2b123c7caa40",
+                "width": 967
+            },
+            "orientation": 1,
+            "position": 32,
+            "ratio": 0.477234401349072523,
+            "type": "Paned"
+        },
+        "orientation": 1,
+        "position": 31,
+        "ratio": 0.31585014409221901,
+        "type": "Paned"
+    },
+    "height": 1735,
+    "name": "main",
+    "synchronizedInput": false,
+    "type": "Session",
+    "uuid": "ff647851-7e8a-419a-8535-18018061cf27",
+    "version": "1.0",
+    "width": 967
+}

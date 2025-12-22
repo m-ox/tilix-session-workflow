@@ -45,7 +45,9 @@ These are mandatory for session-based execution to work correctly.
 
 1. At the TOP of ~/.bashrc
 # Only run for interactive shells
+```
 [[ $- != *i* ]] && return
+```
 
 # Load Tilix directory dispatcher (definitions only)
 ```
